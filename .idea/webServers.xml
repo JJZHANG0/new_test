@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="446f38f4-92f4-4e71-9634-2aa27a419341" name="pi">
+        <fileTransfer rootFolder="/home/pi" accessType="SFTP" host="10.200.2.244" port="22" sshConfigId="81c2d365-f0be-4d29-ae82-cbb1a1d9adc1" sshConfig="pi@10.200.2.244:22 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" keepAliveTimeout="0" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
